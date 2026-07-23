@@ -9,12 +9,15 @@ Building scalable web applications, AI-powered SaaS products, and automation sol
 
 ## 🚀 About Me
 
-- 💻 Full Stack Software Developer from India 🇮🇳
-- 🔭 Currently building **ReviewCraft** – AI Review Management Platform
-- 🛠️ Developing **WorkPilot** – Smart Productivity & Work Management System
-- 🌱 Learning **System Design, Cloud, Docker & Kubernetes**
-- 🤝 Open to collaborating on Open Source, SaaS and AI Projects
-- ⚡ Passionate about solving real-world problems with technology
+💻 Full Stack Software Developer
+
+🚀 Building AI SaaS products
+
+📚 Learning System Design & Cloud
+
+🌍 Open Source Contributor
+
+☕ Coffee + Code
 
 ---
 
