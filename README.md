@@ -21,32 +21,29 @@ Building scalable web applications, AI-powered SaaS products, and automation sol
 
 ---
 
-## 💼 Tech Stack
+Languages
+PHP • JavaScript • TypeScript
 
-### Languages
+Frontend
+React
+Tailwind CSS
+Alpine.js
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+Backend
+Laravel
+Node.js
+Express
 
-### Frontend
+Database
+MySQL
+PostgreSQL
+MongoDB
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-77C1D2?style=for-the-badge&logo=alpinedotjs)
-
-### Backend
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-
+Tools
+Git
+Docker
+Linux
+VS Code
 ### Tools
 
 Git • Docker • Linux • VS Code • GitHub • Postman
@@ -66,27 +63,32 @@ Complete ERP for educational institutions built using modern web technologies.
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nitto-gt07&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitto-gt07&layout=compact&theme=github_dark"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nitto-gt07&show_icons=true&theme=github_dark" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitto-gt07&layout=compact&theme=github_dark" />
 </p>
+## 🏆 GitHub Trophies
 
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nitto-gt07&theme=algolia&margin-w=15&margin-h=15" />
+</p>
 
 ## 🔥 GitHub Streak
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=nitto-gt07&theme=github-dark" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=nitto-gt07&theme=github-dark"/>
+## 👀 Profile Views
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nitto-gt07&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
+
 
 ## 📫 Connect With Me
 
