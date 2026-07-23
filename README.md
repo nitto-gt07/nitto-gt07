@@ -59,9 +59,6 @@ Building scalable web applications, AI-powered SaaS products, and automation sol
 
 ## 🚀 Featured Projects
 
-### ⭐ ReviewCraft
-AI-powered Google Business review generation and reply platform.
-
 ### ⭐ WorkPilot
 Smart work tracker with attendance, file management, cloud sync and analytics.
 
